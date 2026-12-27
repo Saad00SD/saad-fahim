@@ -78,3 +78,6 @@ jspm_packages/
 # Temporary folders
 tmp/
 temp/
+
+# Local tool settings
+.claude/

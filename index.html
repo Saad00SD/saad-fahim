@@ -3,21 +3,36 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#101211" />
-    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
-    <title>Saad Fahim</title>
-    <meta name="description" content="Saad Fahim is an AI engineer building intelligent solutions with generative AI, machine learning, computer vision, and data engineering." />
-    <meta name="author" content="Saad" />
-
-    <meta property="og:title" content="Saad Fahim" />
-    <meta property="og:description" content="Turning complexity into intelligence. Explore work in generative AI, computer vision, and data engineering." />
+    <meta name="theme-color" content="#eff2f5" />
+    <title>Saad Fahim | AI Engineer</title>
+    <meta name="description" content="Saad Fahim is an AI Engineer in Dubai building AI agents, RAG pipelines and automation workflows, with experience in machine learning, data science and software engineering." />
+    <meta name="author" content="Saad Fahim" />
+    <link rel="canonical" href="https://saad00sd.github.io/saad-fahim/" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png?v=3" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta property="og:title" content="Saad Fahim | AI Engineer" />
+    <meta property="og:description" content="AI agents, multi-agent systems, RAG pipelines and intelligent automation workflows." />
     <meta property="og:type" content="website" />
-
+    <meta property="og:url" content="https://saad00sd.github.io/saad-fahim/" />
+    <meta property="og:image" content="https://saad00sd.github.io/saad-fahim/og.png" />
     <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      // Set the theme before anything is drawn, so the page never flashes the wrong one.
+      (function () {
+        var t;
+        try { t = localStorage.getItem('portfolio-theme'); } catch (e) {}
+        if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.dataset.theme = t;
+      })();
+    </script>
   </head>
-
   <body>
     <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+    <noscript>
+      <h1>Saad Fahim, AI Engineer</h1>
+      <p>This page needs JavaScript. You can still <a href="uploads/saad-fahim-cv.pdf">read my CV</a> or email mohsaadfahim@gmail.com.</p>
+    </noscript>
+    <script type="module" src="/src/site/main.tsx"></script>
   </body>
 </html>
