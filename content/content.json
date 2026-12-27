@@ -1,0 +1,682 @@
+{
+  "version": 1,
+  "profile": {
+    "name": "Saad Fahim",
+    "role": "AI Engineer",
+    "tagline": "Agentic AI & Intelligent Automation",
+    "location": "Dubai, UAE",
+    "email": "mohsaadfahim@gmail.com",
+    "phone": "+971568542326",
+    "linkedin": "https://www.linkedin.com/in/saadfahim-sd/",
+    "github": "https://github.com/Saad00SD",
+    "cv": "uploads/saad-fahim-cv.pdf",
+    "avatar": "uploads/avatar.jpg",
+    "portrait": "uploads/portrait-graduation.jpg",
+    "summary": [
+      "AI Engineer with hands-on experience in designing, developing, and optimizing Generative AI solutions, intelligent AI agents, multi-agent systems, RAG pipelines, and agentic automation workflows for real-world business applications.",
+      "Also experienced in machine learning, data science and software engineering: training computer vision models on 30,000+ images, building ETL and analytics pipelines, and developing backend applications with C# and MySQL.",
+      "Strong software engineering foundation with experience in building scalable, reliable, and production-ready AI solutions that address complex business challenges and improve operational efficiency.",
+      "A fast learner with a proactive mindset, strong problem-solving abilities, and a commitment to continuous learning and professional excellence."
+    ]
+  },
+  "hero": {
+    "lead": "builds",
+    "intro": "AI Engineer in Dubai. I design agents, multi-agent systems and automation workflows, and take them from a business problem to production. That work is backed by hands-on experience in machine learning, data science and software engineering.",
+    "workflows": [
+      {
+        "id": "agents",
+        "label": "multi-agent systems",
+        "nodes": [
+          {
+            "title": "New request",
+            "text": "Trigger"
+          },
+          {
+            "title": "Research agent",
+            "text": "Searches sources"
+          },
+          {
+            "title": "Data agent",
+            "text": "Queries databases"
+          },
+          {
+            "title": "Writer agent",
+            "text": "Drafts the result"
+          },
+          {
+            "title": "Human review",
+            "text": "Approve or revise"
+          },
+          {
+            "title": "Delivered",
+            "text": "Result sent"
+          }
+        ]
+      },
+      {
+        "id": "rag",
+        "label": "RAG pipelines",
+        "nodes": [
+          {
+            "title": "Documents",
+            "text": "Ingest and split"
+          },
+          {
+            "title": "Embeddings",
+            "text": "Turn text to vectors"
+          },
+          {
+            "title": "Vector store",
+            "text": "Semantic search"
+          },
+          {
+            "title": "Question",
+            "text": "Natural language"
+          },
+          {
+            "title": "Grounded answer",
+            "text": "With its sources"
+          },
+          {
+            "title": "Evaluation",
+            "text": "Quality check"
+          }
+        ]
+      },
+      {
+        "id": "automation",
+        "label": "AI automations",
+        "nodes": [
+          {
+            "title": "Webhook",
+            "text": "An event arrives"
+          },
+          {
+            "title": "Validate data",
+            "text": "Check the fields"
+          },
+          {
+            "title": "Decide",
+            "text": "LLM picks a route"
+          },
+          {
+            "title": "Approval",
+            "text": "Human in the loop"
+          },
+          {
+            "title": "Update systems",
+            "text": "Call external APIs"
+          },
+          {
+            "title": "Notify team",
+            "text": "Send a summary"
+          }
+        ]
+      }
+    ],
+    "areas": [
+      "AI & Automation",
+      "Machine Learning",
+      "Data Science",
+      "Software Engineering"
+    ]
+  },
+  "sections": [
+    {
+      "id": "experience",
+      "type": "experience",
+      "title": "Experience",
+      "nav": "Experience",
+      "intro": "",
+      "visible": true
+    },
+    {
+      "id": "projects",
+      "type": "projects",
+      "title": "Projects",
+      "nav": "Projects",
+      "intro": "AI agents and chatbots first, then machine learning, data and software projects. Most have public code.",
+      "visible": true
+    },
+    {
+      "id": "skills",
+      "type": "skills",
+      "title": "Skills",
+      "nav": "Skills",
+      "intro": "Select an outlined skill to see where I have used it.",
+      "visible": true
+    },
+    {
+      "id": "about",
+      "type": "about",
+      "title": "About me",
+      "nav": "About",
+      "intro": "",
+      "visible": true
+    },
+    {
+      "id": "certifications",
+      "type": "certifications",
+      "title": "Certifications",
+      "nav": "Certifications",
+      "intro": "",
+      "visible": true
+    }
+  ],
+  "experience": [
+    {
+      "id": "elchai",
+      "visible": true,
+      "title": "AI Engineer",
+      "company": "Elchai World FZCO",
+      "location": "Dubai, UAE",
+      "period": "Nov 2026 – Present",
+      "points": [
+        "Develop and optimize production-grade AI agents, multi-agent systems, and intelligent automation workflows using n8n and Conductor (Orkes).",
+        "Design and implement scalable agentic AI solutions by integrating LLMs, external APIs, and enterprise systems to automate complex business processes and decision-making.",
+        "Enhance existing AI workflows through prompt engineering, workflow orchestration, performance optimization, error handling, and human-in-the-loop mechanisms to improve system reliability and operational efficiency."
+      ]
+    },
+    {
+      "id": "sherbet",
+      "visible": true,
+      "title": "AI Engineer",
+      "company": "Sherbet Rewards & Motivation Technologies Ltd",
+      "location": "London, UK",
+      "period": "Jan 2024 – Oct 2026",
+      "points": [
+        "Designed and developed Generative AI and agentic AI solutions using Python, LangGraph, and multi-agent architectures to automate enterprise business processes.",
+        "Implemented RAG pipelines incorporating data ingestion, embeddings, semantic retrieval, and context-grounded responses, integrating Hugging Face models and Ollama.",
+        "Developed intelligent AI workflows for business requirement extraction, data validation, and automated AI-driven notifications for the BYD Portal based on sales performance, user activity, and rewards.",
+        "Developed voice-enabled feedback collection and OCR-based document intelligence solutions using speech-to-text integration and Google Cloud Document AI.",
+        "Supported AI application development, containerization, and cloud deployment using Docker, GitHub Actions, and CI/CD pipelines."
+      ]
+    },
+    {
+      "id": "sherbet-trainee",
+      "visible": false,
+      "title": "AI/ML Engineer · Trainee",
+      "company": "Sherbet Rewards and Technologies",
+      "location": "London, UK",
+      "period": "Jan — Jun 2025",
+      "points": []
+    },
+    {
+      "id": "teaching-assistant",
+      "visible": true,
+      "title": "Teaching Assistant",
+      "company": "PAF-IAST University",
+      "location": "Haripur, Pakistan",
+      "period": "Feb — Jun 2025",
+      "points": []
+    },
+    {
+      "id": "it-starter",
+      "visible": true,
+      "title": "Software Engineer",
+      "company": "IT Starter Pvt Ltd.",
+      "location": "Colombo, Sri Lanka",
+      "period": "Jun 2022 – Dec 2023",
+      "points": [
+        "Developed and maintained desktop applications using C# and MySQL, gaining hands-on experience in backend application development, database design, and data management.",
+        "Developed foundational skills in backend architecture, API development, database integration, and application development, establishing a strong technical foundation for building scalable AI-powered solutions.",
+        "Applied software engineering principles, industry best practices, and Agile development methodologies throughout the software development lifecycle."
+      ]
+    },
+    {
+      "id": "erp-intern",
+      "visible": true,
+      "title": "ERP Intern",
+      "company": "Datamation Systems (Pvt) Limited",
+      "location": "Colombo, Sri Lanka",
+      "period": "Aug — Sep 2023",
+      "points": []
+    },
+    {
+      "id": "robotics-intern",
+      "visible": true,
+      "title": "Robotics Intern",
+      "company": "SPCAI",
+      "location": "Haripur, Pakistan",
+      "period": "Jul — Aug 2022",
+      "points": []
+    }
+  ],
+  "projects": [
+    {
+      "id": "client-demo-generator",
+      "visible": true,
+      "category": "Agentic AI",
+      "title": "AI-Powered Client Demo Generator",
+      "description": "Engineered an agentic AI workflow to automate the generation of customized, client-branded demo websites, incorporating requirement extraction, data validation, multilingual configuration, and automated testing through reusable templates.",
+      "flow": [
+        "Client brief",
+        "Extract",
+        "Validate",
+        "Branded demo"
+      ],
+      "tags": [
+        "Python",
+        "FastAPI",
+        "LangGraph",
+        "Pydantic",
+        "Next.js",
+        "TypeScript",
+        "OpenAI",
+        "LangChain"
+      ],
+      "liveUrl": "https://client-demo-generator-psi.vercel.app/",
+      "repoUrl": "https://github.com/Saad00SD/agentic-Client-Demo-Generator",
+      "image": ""
+    },
+    {
+      "id": "enterprise-data-assistant",
+      "visible": true,
+      "category": "Generative AI",
+      "title": "Enterprise AI Data Assistant",
+      "description": "Built an AI-enabled solution integrating RAG and NL2SQL workflows to enable natural language querying, semantic retrieval, context-grounded responses, and access to structured and unstructured enterprise data.",
+      "flow": [
+        "Question",
+        "Route",
+        "RAG or SQL",
+        "Answer"
+      ],
+      "tags": [
+        "GCP",
+        "AlloyDB AI",
+        "RAG",
+        "NL2SQL",
+        "Gemini",
+        "Vertex AI",
+        "Python",
+        "React"
+      ],
+      "liveUrl": "",
+      "repoUrl": "https://github.com/Saad00SD/AlloyDB-AI---RAG-nl2sql-ChatBot",
+      "image": ""
+    },
+    {
+      "id": "warehouse-chatbot",
+      "visible": true,
+      "category": "Generative AI",
+      "title": "NLP-based Warehouse and Retail Sales Data Chatbot",
+      "description": "Built an LLM-powered chatbot to analyze warehouse and retail sales datasets, enabling natural language business queries and structured data analysis through CSV-based data pipelines.",
+      "flow": [
+        "Sales CSV",
+        "LLaMA 3",
+        "Insight"
+      ],
+      "tags": [
+        "LLaMA 3",
+        "Groq",
+        "LangChain",
+        "Streamlit",
+        "Python"
+      ],
+      "liveUrl": "",
+      "repoUrl": "https://github.com/Saad00SD/Warehouse-ChatBot",
+      "image": ""
+    },
+    {
+      "id": "sentiment-dashboard",
+      "visible": true,
+      "category": "Data science & engineering",
+      "title": "StarRocks-Powered Sentiment Analytics Dashboard",
+      "description": "Built an end-to-end social media sentiment analytics platform with real-time dashboards using StarRocks OLAP, FastAPI services, and a React front end.",
+      "flow": [
+        "Posts",
+        "StarRocks",
+        "Dashboard"
+      ],
+      "tags": [
+        "StarRocks",
+        "FastAPI",
+        "Python",
+        "React",
+        "JavaScript",
+        "Docker"
+      ],
+      "liveUrl": "",
+      "repoUrl": "https://github.com/Saad00SD/sentiment-analytics-dashboard-with-starrock",
+      "image": ""
+    },
+    {
+      "id": "inova",
+      "visible": true,
+      "category": "Machine learning",
+      "title": "Intelligent Traffic Control System with Anomaly Detection & Response",
+      "description": "Designed and evaluated CNN-based computer vision models using 30,000+ images for traffic anomaly and accident detection, including data preprocessing, model training, validation, and image classification.",
+      "flow": [
+        "Camera",
+        "CNN",
+        "Alert"
+      ],
+      "tags": [
+        "Python",
+        "TensorFlow",
+        "PyTorch",
+        "OpenCV",
+        "CNN",
+        "Image Classification",
+        "Django"
+      ],
+      "liveUrl": "",
+      "repoUrl": "https://github.com/Saad00SD/iNovatcs-Intelligent_Traffic_Control_System_Final-Year-Project",
+      "image": ""
+    },
+    {
+      "id": "hotel-etl",
+      "visible": true,
+      "category": "Data science & engineering",
+      "title": "Hotel Booking ETL Pipeline",
+      "description": "Engineered an end-to-end ETL pipeline processing 119K+ hotel booking records, implementing data cleaning, transformation, validation, quality checks, and SQL query optimization to achieve 11.5× faster execution.",
+      "flow": [
+        "AWS S3",
+        "Clean",
+        "PostgreSQL"
+      ],
+      "tags": [
+        "Python",
+        "Pandas",
+        "AWS S3",
+        "Boto3",
+        "PostgreSQL",
+        "SQLAlchemy",
+        "SQL",
+        "Pytest"
+      ],
+      "liveUrl": "",
+      "repoUrl": "https://github.com/Saad00SD/hotel-booking-etl-pipeline",
+      "image": ""
+    },
+    {
+      "id": "voice-feature",
+      "visible": true,
+      "category": "Generative AI",
+      "title": "Voice Feature",
+      "description": "A feedback collection prototype with voice recording, speech-to-text transcription, and text responses. Includes audience targeting and an admin interface.",
+      "flow": [
+        "Voice",
+        "Transcript",
+        "Feedback"
+      ],
+      "tags": [
+        "Next.js",
+        "Supabase",
+        "Web Speech API"
+      ],
+      "liveUrl": "",
+      "repoUrl": "https://github.com/Saad00SD/voice-feature",
+      "image": ""
+    },
+    {
+      "id": "memory-chatbot",
+      "visible": true,
+      "category": "Generative AI",
+      "title": "Memory-powered AI",
+      "description": "A conversational assistant that remembers context across interactions, connecting language models with persistent memory.",
+      "flow": [
+        "Message",
+        "Recall",
+        "Reply"
+      ],
+      "tags": [
+        "LangChain",
+        "OpenAI",
+        "Mem0"
+      ],
+      "liveUrl": "",
+      "repoUrl": "https://github.com/Saad00SD/Memory-Powered-Chatbot-With-OpenAI-mem0",
+      "image": ""
+    },
+    {
+      "id": "tokyo-olympics",
+      "visible": true,
+      "category": "Data science & engineering",
+      "title": "Tokyo Olympics 2020 Data Analytics",
+      "description": "An analytics pipeline for Tokyo 2020, transforming Olympic datasets into structured, explorable insights.",
+      "flow": [
+        "Datasets",
+        "Spark",
+        "Insights"
+      ],
+      "tags": [
+        "Azure",
+        "Apache Spark",
+        "Databricks"
+      ],
+      "liveUrl": "",
+      "repoUrl": "https://github.com/Saad00SD/Tokyo_Olympic_2020_Data_Analytics",
+      "image": ""
+    }
+  ],
+  "skills": [
+    {
+      "id": "genai",
+      "visible": true,
+      "title": "Generative AI & Agentic AI",
+      "items": [
+        "LLMs",
+        "AI Agents",
+        "Multi-Agent Systems",
+        "RAG",
+        "Prompt Engineering",
+        "MCP Integration",
+        "Embeddings",
+        "Semantic Search",
+        "LLM Evaluation"
+      ]
+    },
+    {
+      "id": "frameworks",
+      "visible": true,
+      "title": "AI Frameworks & Models",
+      "items": [
+        "LangChain",
+        "LangGraph",
+        "Hugging Face",
+        "Ollama",
+        "LangSmith",
+        "OpenAI",
+        "Anthropic Claude"
+      ]
+    },
+    {
+      "id": "automation",
+      "visible": true,
+      "title": "Workflow Automation & Orchestration",
+      "items": [
+        "n8n",
+        "Conductor OSS",
+        "Orkes Conductor",
+        "Kestra",
+        "Multi-Agent Orchestration",
+        "Human-in-the-Loop",
+        "Workflow Optimization",
+        "Event-Driven Automation",
+        "API Integration"
+      ]
+    },
+    {
+      "id": "programming",
+      "visible": true,
+      "title": "Programming & Software Development",
+      "items": [
+        "Python",
+        "C#",
+        "SQL",
+        "JavaScript",
+        "TypeScript",
+        "FastAPI",
+        "Django",
+        "React",
+        "Next.js"
+      ]
+    },
+    {
+      "id": "databases",
+      "visible": true,
+      "title": "Databases & Vector Search",
+      "items": [
+        "Pinecone",
+        "ChromaDB",
+        "AlloyDB AI",
+        "PostgreSQL",
+        "MySQL",
+        "MS SQL Server",
+        "StarRocks",
+        "SQLite"
+      ]
+    },
+    {
+      "id": "cloud",
+      "visible": true,
+      "title": "Cloud, DevOps & MLOps",
+      "items": [
+        "GCP",
+        "Microsoft Azure",
+        "AWS",
+        "Docker",
+        "Git",
+        "GitHub Actions",
+        "CI/CD",
+        "MLflow"
+      ]
+    },
+    {
+      "id": "ml",
+      "visible": true,
+      "title": "Machine Learning & Deep Learning",
+      "items": [
+        "NLP",
+        "Computer Vision",
+        "TensorFlow",
+        "PyTorch",
+        "OpenCV",
+        "CNN",
+        "Image Classification",
+        "Model Training and Evaluation"
+      ]
+    },
+    {
+      "id": "data-science",
+      "visible": true,
+      "title": "Data Science & Analytics",
+      "items": [
+        "Pandas",
+        "NumPy",
+        "Scikit-learn",
+        "PySpark",
+        "Matplotlib",
+        "Seaborn",
+        "ETL Pipelines",
+        "Data Analytics"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "id": "bsc",
+      "visible": true,
+      "title": "BSc Computer Science",
+      "school": "Pak-Austria Fachhochschule IAST, Haripur, Pakistan",
+      "period": "2021 – 2025",
+      "note": "Second Class – Upper"
+    }
+  ],
+  "awards": [
+    {
+      "id": "uraan",
+      "visible": true,
+      "title": "Runner-up, URAAN Semester Project Exhibition",
+      "period": "2023",
+      "text": "Recognized for a hostel management system built to support student registration, room allocation, mess management, and automated fee calculation.",
+      "image": "uploads/uraan-exhibition.jpg"
+    },
+    {
+      "id": "deans-list",
+      "visible": true,
+      "title": "Dean’s List of Honor",
+      "period": "Fall 2021",
+      "text": "Academic excellence at PAF-IAST, GPA 3.92.",
+      "image": ""
+    }
+  ],
+  "certifications": [
+    {
+      "id": "ml-spec",
+      "visible": true,
+      "title": "Machine Learning Specialization",
+      "issuer": "DeepLearning.AI",
+      "year": "2025",
+      "credential": "TH2FNPLD3Q2T",
+      "file": "uploads/sample-certificate.pdf",
+      "url": ""
+    },
+    {
+      "id": "genai-explorer",
+      "visible": true,
+      "title": "Generative AI Explorer",
+      "issuer": "Google Cloud Skills Boost",
+      "year": "2025",
+      "credential": "13679043",
+      "file": "uploads/sample-certificate.pdf",
+      "url": ""
+    },
+    {
+      "id": "mlops-100",
+      "visible": true,
+      "title": "100 Days of MLOps",
+      "issuer": "KodeKloud",
+      "year": "",
+      "credential": "",
+      "file": "uploads/sample-certificate.pdf",
+      "url": ""
+    },
+    {
+      "id": "cloud-100",
+      "visible": true,
+      "title": "100 Days of Cloud: Azure and AWS",
+      "issuer": "KodeKloud",
+      "year": "",
+      "credential": "",
+      "file": "uploads/sample-certificate.pdf",
+      "url": ""
+    },
+    {
+      "id": "devops-100",
+      "visible": true,
+      "title": "100 Days of DevOps",
+      "issuer": "KodeKloud",
+      "year": "",
+      "credential": "",
+      "file": "uploads/sample-certificate.pdf",
+      "url": ""
+    },
+    {
+      "id": "python",
+      "visible": true,
+      "title": "Python Programming",
+      "issuer": "University of Moratuwa",
+      "year": "2024",
+      "credential": "meytDnM1HT",
+      "file": "uploads/sample-certificate.pdf",
+      "url": ""
+    },
+    {
+      "id": "web-design",
+      "visible": true,
+      "title": "Web Design for Beginners",
+      "issuer": "University of Moratuwa",
+      "year": "2024",
+      "credential": "Xw4Gu7MlGk",
+      "file": "uploads/sample-certificate.pdf",
+      "url": ""
+    }
+  ],
+  "settings": {
+    "accent": "ember",
+    "defaultTheme": "system"
+  },
+  "updatedAt": "2026-12-27T00:00:00.000Z"
+}
